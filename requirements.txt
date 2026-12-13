@@ -1,0 +1,5 @@
+Langchain-google-genai 
+langchain 
+langchain-community
+Langchain-text-splitters
+dotenv
