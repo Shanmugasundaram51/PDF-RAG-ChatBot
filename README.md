@@ -1,56 +1,79 @@
 📄 PDF RAG Q&A Chatbot
 
-An AI-powered PDF Question & Answer Chatbot built using Retrieval-Augmented Generation (RAG), LangChain, Google Gemini, and Streamlit.
+An AI-powered chatbot that lets you chat with your PDF documents using Retrieval-Augmented Generation (RAG).
 
-This application allows users to upload a PDF document and ask questions about its content. It retrieves the most relevant information from the uploaded document using vector embeddings and generates accurate, context-aware responses using Google's Gemini LLM.
+Upload a PDF, ask questions, and get intelligent, context-aware answers powered by Google Gemini, LangChain, and Streamlit.
 
-🚀 Features
-PDF Upload: Upload PDF documents directly through the Streamlit interface.
-Document Processing: Extracts text from PDFs using LangChain's PyPDFLoader.
-Text Chunking: Splits documents into smaller chunks using RecursiveCharacterTextSplitter.
-Semantic Search: Uses Google Gemini embeddings to find relevant document content.
-RAG-based Question Answering: Generates responses based on retrieved document context.
-Conversational Interface: Maintains chat history throughout the session.
-Interactive UI: Simple and user-friendly interface built with Streamlit.
+✨ Features
+📁 PDF Upload – Upload PDF documents directly through the application.
+📖 Text Extraction – Extract document content using PyPDFLoader.
+✂️ Text Chunking – Split documents into manageable chunks using LangChain.
+🧠 Semantic Search – Retrieve relevant information using Google Gemini embeddings.
+🤖 AI-Powered Answers – Generate contextual responses using Gemini 2.5 Flash.
+💬 Chat Interface – Ask multiple questions and maintain conversation history.
+⚡ Interactive UI – Simple and intuitive interface built with Streamlit.
 🛠️ Tech Stack
 Technology	Purpose
 Python	Core programming language
-Streamlit	Web application interface
+Streamlit	Frontend and user interface
 LangChain	RAG pipeline and document processing
-Google Gemini 2.5 Flash	LLM for generating answers
+Google Gemini 2.5 Flash	Large Language Model
 Gemini Embeddings	Text embedding generation
 PyPDFLoader	PDF text extraction
-InMemoryVectorStore	Vector storage and similarity search
-python-dotenv	Environment variable management
-🧠 How It Works
+InMemoryVectorStore	Vector storage and retrieval
+Python-dotenv	Environment variable management
+🧠 RAG Workflow
 
-The project follows a Retrieval-Augmented Generation (RAG) workflow.
+The application follows a Retrieval-Augmented Generation workflow:
 
-Upload PDF: The user uploads a PDF document through the Streamlit application.
-Text Extraction: PyPDFLoader extracts text from the PDF.
-Text Splitting: The extracted text is divided into smaller chunks using a recursive character text splitter.
-Embedding Generation: Google Gemini embedding models convert text chunks into vector representations.
-Vector Storage: The generated embeddings are stored in an in-memory vector store.
-User Query: The user asks a question related to the uploaded PDF.
-Similarity Search: The vector store retrieves the most relevant chunks based on semantic similarity.
-Answer Generation: The retrieved context and user question are passed to Gemini 2.5 Flash.
-Response: The chatbot generates and displays a context-aware answer.
+1. Document Upload
+
+User uploads a PDF document.
+
+2. Text Extraction
+
+PyPDFLoader extracts text from the uploaded PDF.
+
+3. Text Chunking
+
+RecursiveCharacterTextSplitter divides the extracted text into smaller chunks.
+
+4. Embedding Generation
+
+Google Gemini Embeddings converts text chunks into vector representations.
+
+5. Vector Storage
+
+The embeddings are stored in an InMemoryVectorStore.
+
+6. Semantic Retrieval
+
+When a user asks a question, the vector store retrieves the most relevant document chunks.
+
+7. Answer Generation
+
+The retrieved context and user query are passed to Gemini 2.5 Flash.
+
+8. Response
+
+The chatbot generates a context-aware answer based on the retrieved document content.
+
 📂 Project Structure
 text
 PDF-RAG-Chatbot/
 │
-├── app.py                  # Main Streamlit application
-├── .env                    # API key configuration
-├── .gitignore              # Files excluded from Git
-├── requirements.txt         # Project dependencies
-└── README.md               # Project documentation
+├── app.py
+├── .env
+├── .gitignore
+├── requirements.txt
+└── README.md
 
 ⚙️ Installation & Setup
 1. Clone the Repository
 bash
 git clone https://github.com/your-username/your-repository-name.git
 
-2. Navigate to the Project Directory
+2. Navigate to the Project
 bash
 cd your-repository-name
 
@@ -76,9 +99,11 @@ source venv/bin/activate
 bash
 pip install -r requirements.txt
 
-5. Configure Google API Key
+5. Configure API Key
 
-Create a .env file in the project root directory:
+Create a .env file in the root directory.
+
+Add your Google API key:
 
 env
 GOOGLE_API_KEY=your_google_api_key
@@ -91,11 +116,11 @@ bash
 streamlit run app.py
 
 
-The application will open in your browser.
+Open the local URL displayed in your terminal to access the chatbot.
 
-📦 Dependencies
+📦 Requirements
 
-You can create a requirements.txt file with the following packages:
+Add the following dependencies to requirements.txt:
 
 text
 streamlit
@@ -106,31 +131,28 @@ langchain-text-splitters
 langchain-google-genai
 pypdf
 
-🔍 Example Use Case
+💡 Example Questions
 
-Imagine uploading a research paper, technical documentation, or an educational PDF.
+After uploading a PDF, you can ask:
 
-You can ask questions such as:
-
-What is the main objective of this document?
-Summarize the key concepts discussed.
-Explain a particular topic in simple terms.
-What are the important findings mentioned in the document?
-Compare two concepts discussed in the PDF.
-
-The chatbot retrieves relevant information from the uploaded document and uses it to generate answers.
-
-🔮 Future Enhancements
+What is this document about?
+Summarize the key points.
+Explain the main concepts in simple terms.
+What are the important findings?
+Give me a summary of a specific topic.
+🚀 Future Improvements
 Support multiple PDF uploads.
-Add source citations with page numbers.
-Implement persistent vector storage using FAISS or ChromaDB.
+Display source references and page numbers.
+Integrate persistent vector databases such as FAISS or ChromaDB.
 Improve conversational memory.
-Add support for DOCX and TXT files.
-Deploy the application using Streamlit Community Cloud.
+Support additional document formats such as DOCX and TXT.
+Deploy the application online.
 👨‍💻 Author
 
 Your Name
 
-If you find this project useful, consider giving the repository a ⭐ on GitHub!
+If you find this project interesting, don't forget to ⭐ the repository!
 
-Built with Python, LangChain, Google Gemini, and Streamlit.
+<p align="center">
+<b>Built with ❤️ using Python, LangChain, Google Gemini & Streamlit</b>
+</p>
