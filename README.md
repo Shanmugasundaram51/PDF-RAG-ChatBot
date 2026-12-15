@@ -1,10 +1,12 @@
-📄 PDF RAG Q&A Chatbot
+📄 **PDF RAG Q&A Chatbot
 
-An AI-powered chatbot that lets you chat with your PDF documents using Retrieval-Augmented Generation (RAG).
+An AI-powered chatbot that lets you chat with your PDF documents using Retrieval-Augmented Generation (RAG).**
 
 Upload a PDF, ask questions, and get intelligent, context-aware answers powered by Google Gemini, LangChain, and Streamlit.
 
 ✨ Features
+
+
 📁 PDF Upload – Upload PDF documents directly through the application.
 📖 Text Extraction – Extract document content using PyPDFLoader.
 ✂️ Text Chunking – Split documents into manageable chunks using LangChain.
@@ -12,6 +14,8 @@ Upload a PDF, ask questions, and get intelligent, context-aware answers powered 
 🤖 AI-Powered Answers – Generate contextual responses using Gemini 2.5 Flash.
 💬 Chat Interface – Ask multiple questions and maintain conversation history.
 ⚡ Interactive UI – Simple and intuitive interface built with Streamlit.
+
+
 🛠️ Tech Stack
 Technology	Purpose
 Python	Core programming language
@@ -71,7 +75,7 @@ PDF-RAG-Chatbot/
 ⚙️ Installation & Setup
 1. Clone the Repository
 bash
-git clone https://github.com/your-username/your-repository-name.git
+git clone <repo link>
 
 2. Navigate to the Project
 bash
@@ -140,19 +144,4 @@ Summarize the key points.
 Explain the main concepts in simple terms.
 What are the important findings?
 Give me a summary of a specific topic.
-🚀 Future Improvements
-Support multiple PDF uploads.
-Display source references and page numbers.
-Integrate persistent vector databases such as FAISS or ChromaDB.
-Improve conversational memory.
-Support additional document formats such as DOCX and TXT.
-Deploy the application online.
-👨‍💻 Author
 
-Your Name
-
-If you find this project interesting, don't forget to ⭐ the repository!
-
-<p align="center">
-<b>Built with ❤️ using Python, LangChain, Google Gemini & Streamlit</b>
-</p>
