@@ -1,6 +1,6 @@
-📄 **PDF RAG Q&A Chatbot
+**📄 PDF RAG Q&A Chatbot**
 
-An AI-powered chatbot that lets you chat with your PDF documents using Retrieval-Augmented Generation (RAG).**
+An AI-powered chatbot that lets you chat with your PDF documents using Retrieval-Augmented Generation (RAG).
 
 Upload a PDF, ask questions, and get intelligent, context-aware answers powered by Google Gemini, LangChain, and Streamlit.
 
